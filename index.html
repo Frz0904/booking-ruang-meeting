@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Ruang Meeting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Form Booking Ruang Meeting</h1>
+            <p>Silakan isi form di bawah ini untuk melakukan pemesanan.</p>
+        </header>
+        <main>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ruang">Pilih Ruang</label>
+                    <div class="radio-group">
+                        <input type="radio" id="ruangKecil" name="ruang" value="Kecil" required>
+                        <label for="ruangKecil">Ruang Kecil</label>
+                        
+                        <input type="radio" id="ruangBesar" name="ruang" value="Besar" required>
+                        <label for="ruangBesar">Ruang Besar</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="jamMulai">Jam Booking Mulai</label>
+                    <input type="datetime-local" id="jamMulai" name="jamMulai" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="jamSelesai">Jam Booking Selesai</label>
+                    <input type="datetime-local" id="jamSelesai" name="jamSelesai" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="keterangan">Keterangan (Opsional)</label>
+                    <textarea id="keterangan" name="keterangan" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" id="submitBtn">Ajukan Booking</button>
+            </form>
+            <div id="message"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
